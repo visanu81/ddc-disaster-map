@@ -2,102 +2,102 @@
    경기북부 시군별 실시간 기상·산림·하천 위험도. */
 
 window.DDC_WEATHER = {
-  "updatedAt": "2026-12-09 23:09",
+  "updatedAt": "2026-12-10 11:11",
   "regions": {
     "dongducheon": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 66,
-        "rain": 0.0,
-        "temp": 5.5,
-        "wind": 0.3
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 90,
+        "rain": 0.7,
+        "temp": 3.0,
+        "wind": 0.8
       },
       "forecast": [
         {
-          "hour": 22,
+          "hour": 10,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 1,
+          "hour": 13,
           "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 5.0
         },
         {
-          "hour": 2,
+          "hour": 14,
           "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 5.0
         },
         {
-          "hour": 3,
+          "hour": 15,
           "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
         },
         {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
+          "hour": 16,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 5.0
         },
         {
-          "hour": 8,
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 19,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 9,
+          "hour": 20,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
+        },
+        {
+          "hour": 21,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
         }
       ],
       "fire": {
@@ -108,98 +108,98 @@ window.DDC_WEATHER = {
     },
     "uijeongbu": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 71,
-        "rain": 0.0,
-        "temp": 5.8,
-        "wind": 1.2
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 94,
+        "rain": 1.0,
+        "temp": 3.8,
+        "wind": 0.4
       },
       "forecast": [
         {
+          "hour": 11,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 12,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 13,
+          "pop": 60,
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 15,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 16,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 19,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 20,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
+        },
+        {
           "hour": 22,
-          "pop": 60,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
+          "pty": "0",
           "temp": 4.0
-        },
-        {
-          "hour": 23,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 0,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 1,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 2,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
         }
       ],
       "fire": {
@@ -210,97 +210,97 @@ window.DDC_WEATHER = {
     },
     "yangju": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 71,
-        "rain": 0.0,
-        "temp": 5.8,
-        "wind": 1.2
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 94,
+        "rain": 1.0,
+        "temp": 3.8,
+        "wind": 0.4
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 13,
+          "pop": 60,
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 15,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 16,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 19,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 20,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
           "temp": 4.0
         },
         {
-          "hour": 1,
-          "pop": 60,
+          "hour": 22,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 2,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
-        },
-        {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 10,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
+          "pty": "0",
           "temp": 4.0
         }
       ],
@@ -312,98 +312,98 @@ window.DDC_WEATHER = {
     },
     "pocheon": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 72,
-        "rain": 0.0,
-        "temp": 5.5,
-        "wind": 1.1
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 99,
+        "rain": 0.5,
+        "temp": 3.5,
+        "wind": 1.9
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 1,
+          "hour": 13,
           "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 4.0
         },
         {
-          "hour": 2,
+          "hour": 14,
           "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
         },
         {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 2.0
-        },
-        {
-          "hour": 9,
+          "hour": 15,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 5.0
         },
         {
-          "hour": 10,
+          "hour": 16,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 5.0
+        },
+        {
+          "hour": 17,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 18,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 19,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 20,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 21,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 22,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
         }
       ],
       "fire": {
@@ -414,98 +414,98 @@ window.DDC_WEATHER = {
     },
     "yeoncheon": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 68,
-        "rain": 0.0,
-        "temp": 5.6,
-        "wind": 1.6
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 95,
+        "rain": 1.0,
+        "temp": 3.2,
+        "wind": 0.7
       },
       "forecast": [
         {
-          "hour": 23,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
-        },
-        {
-          "hour": 0,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
-        },
-        {
-          "hour": 1,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 2,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 2.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 2.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 2.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 2.0
-        },
-        {
-          "hour": 9,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 10,
+          "hour": 13,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 15,
+          "pop": 60,
+          "pcp": 2.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 16,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 17,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 18,
           "pop": 30,
           "pcp": 0,
           "pty": "0",
-          "temp": 3.0
+          "temp": 4.0
+        },
+        {
+          "hour": 19,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
+        },
+        {
+          "hour": 20,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
+        },
+        {
+          "hour": 22,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
         }
       ],
       "fire": {
@@ -516,98 +516,98 @@ window.DDC_WEATHER = {
     },
     "gapyeong": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 72,
-        "rain": 0.0,
-        "temp": 5.5,
-        "wind": 3.8
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 91,
+        "rain": 0.7,
+        "temp": 3.2,
+        "wind": 2.4
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 0,
+          "hour": 12,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 13,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 14,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 15,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 16,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 17,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 18,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 3.0
+        },
+        {
+          "hour": 19,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 1,
+          "hour": 20,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 3.0
         },
         {
-          "hour": 2,
+          "hour": 21,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         },
         {
-          "hour": 3,
+          "hour": 22,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 10,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
+          "temp": 4.0
         }
       ],
       "fire": {
@@ -618,98 +618,98 @@ window.DDC_WEATHER = {
     },
     "namyangju": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 70,
-        "rain": 0.0,
-        "temp": 6.4,
-        "wind": 2.5
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 87,
+        "rain": 0.5,
+        "temp": 4.3,
+        "wind": 2.2
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 4.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 5.0
         },
         {
-          "hour": 1,
+          "hour": 13,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 5.0
         },
         {
-          "hour": 2,
+          "hour": 15,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 5.0
         },
         {
-          "hour": 3,
+          "hour": 16,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 5.0
         },
         {
-          "hour": 4,
-          "pop": 60,
+          "hour": 17,
+          "pop": 30,
           "pcp": 0,
-          "pty": "2",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 5,
-          "pop": 60,
+          "hour": 18,
+          "pop": 30,
           "pcp": 0,
-          "pty": "2",
-          "temp": 3.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
+          "hour": 19,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 5.0
         },
         {
-          "hour": 8,
+          "hour": 20,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 3.0
+          "temp": 5.0
         },
         {
-          "hour": 9,
-          "pop": 60,
+          "hour": 21,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 10,
-          "pop": 60,
+          "hour": 22,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 5.0
         }
       ],
       "fire": {
@@ -720,98 +720,98 @@ window.DDC_WEATHER = {
     },
     "guri": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 69,
-        "rain": 0.0,
-        "temp": 6.0,
-        "wind": 5.0
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 85,
+        "rain": 2.0,
+        "temp": 3.7,
+        "wind": 3.7
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 4.0
+        },
+        {
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 0,
+          "hour": 13,
+          "pop": 60,
+          "pcp": 1.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 1,
+          "hour": 15,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 6.0
         },
         {
-          "hour": 2,
+          "hour": 16,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
-          "temp": 4.0
+          "temp": 6.0
         },
         {
-          "hour": 3,
-          "pop": 60,
+          "hour": 17,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 6.0
         },
         {
-          "hour": 4,
-          "pop": 60,
+          "hour": 18,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 6.0
         },
         {
-          "hour": 5,
-          "pop": 60,
+          "hour": 19,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 6,
-          "pop": 60,
+          "hour": 20,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 7,
-          "pop": 60,
+          "hour": 21,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
+          "pty": "0",
+          "temp": 5.0
         },
         {
-          "hour": 8,
-          "pop": 60,
+          "hour": 22,
+          "pop": 30,
           "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 10,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
+          "pty": "0",
+          "temp": 5.0
         }
       ],
       "fire": {
@@ -822,98 +822,98 @@ window.DDC_WEATHER = {
     },
     "paju": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 74,
-        "rain": 0.0,
-        "temp": 6.2,
-        "wind": 2.1
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 94,
+        "rain": 0.5,
+        "temp": 3.6,
+        "wind": 3.3
       },
       "forecast": [
         {
-          "hour": 23,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 0,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 1,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 2,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 10,
+          "hour": 11,
           "pop": 30,
           "pcp": 0,
           "pty": "0",
-          "temp": 3.0
+          "temp": 4.0
+        },
+        {
+          "hour": 12,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
+        },
+        {
+          "hour": 13,
+          "pop": 60,
+          "pcp": 3.0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 14,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 5.0
+        },
+        {
+          "hour": 15,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 16,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 19,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 20,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 5.0
+        },
+        {
+          "hour": 22,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 4.0
         }
       ],
       "fire": {
@@ -924,98 +924,98 @@ window.DDC_WEATHER = {
     },
     "goyang": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 68,
-        "rain": 0.0,
-        "temp": 6.8,
-        "wind": 2.9
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 88,
+        "rain": 1.0,
+        "temp": 4.2,
+        "wind": 2.5
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 1,
+          "hour": 13,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
+          "temp": 6.0
+        },
+        {
+          "hour": 14,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 15,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 6.0
+        },
+        {
+          "hour": 16,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 19,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 20,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 22,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
           "temp": 5.0
-        },
-        {
-          "hour": 2,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 10,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
         }
       ],
       "fire": {
@@ -1026,98 +1026,98 @@ window.DDC_WEATHER = {
     },
     "ilsan": {
       "current": {
-        "pty": "0",
-        "ptyText": "없음",
-        "icon": "🌤",
-        "humid": 68,
-        "rain": 0.0,
-        "temp": 6.8,
-        "wind": 2.9
+        "pty": "1",
+        "ptyText": "비",
+        "icon": "🌧",
+        "humid": 88,
+        "rain": 1.0,
+        "temp": 4.2,
+        "wind": 2.5
       },
       "forecast": [
         {
-          "hour": 23,
+          "hour": 11,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 0,
+          "hour": 12,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
           "temp": 5.0
         },
         {
-          "hour": 1,
+          "hour": 13,
           "pop": 60,
           "pcp": 0,
           "pty": "1",
+          "temp": 6.0
+        },
+        {
+          "hour": 14,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 15,
+          "pop": 60,
+          "pcp": 0,
+          "pty": "1",
+          "temp": 6.0
+        },
+        {
+          "hour": 16,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 17,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 18,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 19,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 20,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 21,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
+          "temp": 6.0
+        },
+        {
+          "hour": 22,
+          "pop": 30,
+          "pcp": 0,
+          "pty": "0",
           "temp": 5.0
-        },
-        {
-          "hour": 2,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 3,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 4,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 5,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 6,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 7,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 8,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 3.0
-        },
-        {
-          "hour": 9,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
-        },
-        {
-          "hour": 10,
-          "pop": 60,
-          "pcp": 0,
-          "pty": "1",
-          "temp": 4.0
         }
       ],
       "fire": {
